@@ -38,16 +38,16 @@ platforms:
       name: "澎湃新闻"
     - id: "ifeng"
       name: "凤凰网"
-    - id: "cankaoxiaoxi"
-      name: "参考消息"
+    #- id: "cankaoxiaoxi"
+    #  name: "参考消息"
     - id: "sputniknewscn"
       name: "卫星通讯社"
     - id: "zaobao"
       name: "联合早报"
-    - id: "mktnews"
-      name: "MKT新闻"
-    - id: "kaopu"
-      name: "靠谱新闻"
+    #- id: "mktnews"
+    #  name: "MKT新闻"
+    #- id: "kaopu"
+    # name: "靠谱新闻"
   
     # === 财经投资类 ===
     - id: "wallstreetcn-hot"
@@ -58,31 +58,17 @@ platforms:
       name: "华尔街见闻 最新"
     - id: "cls-hot"
       name: "财联社热门"
-    - id: "gelonghui"
-      name: "格隆汇"
+    #- id: "gelonghui"
+    #  name: "格隆汇"
     - id: "xueqiu"
       name: "雪球"
     - id: "jin10"
       name: "金十数据"
-    - id: "fastbull"
-      name: "快讯通"
+  
 
     # === 下面是之前的 ===
-  
-    - id: "toutiao"
-      name: "今日头条"
-    - id: "baidu"
-      name: "百度热搜"
-    - id: "wallstreetcn-hot"
-      name: "华尔街见闻"
-    - id: "thepaper"
-      name: "澎湃新闻"
     - id: "bilibili-hot-search"
       name: "bilibili 热搜"
-    - id: "cls-hot"
-      name: "财联社热门"
-    - id: "ifeng"
-      name: "凤凰网"
     - id: "weibo"
       name: "微博"
     - id: "douyin"
@@ -167,7 +153,7 @@ rss:
 #    • 适用场景：避免重复信息干扰
 # ===============================================================
 report:
-  mode: "current"                     # 可选: daily | current | incremental
+  mode: "incremental"                     # 可选: daily | current | incremental
   display_mode: "keyword"             # 分组维度: keyword | platform
                                       # keyword: 按关键词分组显示（默认）
                                       # platform: 按平台/来源分组显示
